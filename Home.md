@@ -1,1 +1,1 @@
-Welcome to the super-jenkins wiki!
+Currently, the super-jenkins wiki is only used for uploading README images.
